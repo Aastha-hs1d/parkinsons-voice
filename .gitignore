@@ -1,0 +1,42 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Models — do NOT commit large joblib/pickle files
+models/*.joblib
+models/*.pkl
+
+# Data files (raw audio, metadata, processed features)
+data/raw/*
+data/processed/*
+data/*.zip
+*.wav
+
+# Results & figures — regenerate, don’t track
+results/*
+figures/*
+
+# Logs
+*.log
+
+# Streamlit byproducts
+.streamlit/
+
+# Temporary files
+*.tmp
+*.bak
